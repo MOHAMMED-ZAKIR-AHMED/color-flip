@@ -1,0 +1,92 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+.btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 280px;
+    left: 20px;
+}
+.btn1,.btn2,.btn3,.btn4,.btn5,.btn6{
+ display:block;
+ width: 10%;
+ height: 50px;
+ margin-top:2%;
+ margin-right: 5rem;
+ border-radius: 3px;
+ font-family: 'Times New Roman', Times, serif;
+ font-weight: 800;
+ letter-spacing: 1px;
+ overflow: hidden;
+}
+.btn1{
+    background-color: black;
+    color: white;
+    cursor: pointer
+
+}
+.btn2{
+    background-color:blue;
+    color: white;
+    cursor: pointer
+
+}
+.btn3{
+    background-color:greenyellow;
+    color: black;
+    cursor: pointer
+    
+}
+.btn4{
+    background-color: crimson;
+    color: white;
+    cursor: pointer
+
+}
+.btn5{
+    background-color:white;
+    color: black;
+    cursor: pointer
+}
+.btn6{
+    background-color:white;
+    color: lightsalmon;
+    cursor: pointer
+}
+.btn1:hover{
+    text-decoration: underline;
+    color:black;
+    background-color: white;
+}
+
+.btn2:hover{
+    text-decoration: underline;
+    color:blue;
+    background-color: white;
+}
+
+.btn3:hover{
+    text-decoration: underline;
+    color:green;
+    background-color:white;
+}
+
+.btn4:hover{
+    text-decoration: underline;
+    color:crimson;
+    background-color: white;
+}
+
+.btn5:hover{
+    text-decoration: underline;
+    color:white;
+    background-color: black;
+}
+.btn6:hover{
+    text-decoration: underline;
+    color:lightsalmon;
+    background-color: black;
+}
